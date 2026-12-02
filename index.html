@@ -7,7 +7,7 @@
 <meta name="description" content="Portfólio de Cézar Novaes, desenvolvedor back-end Java, Node.js e PostgreSQL. APIs, regras de negócio, web scraping e automação.">
 <meta property="og:title" content="Cézar Novaes | Desenvolvedor Back-end">
 <meta property="og:description" content="Java, Node.js e PostgreSQL. APIs, regras de negócio, web scraping e automação.">
-<meta property="og:image" content="https://cezarnovaes.github.io/Portifolio-Website/images/projetos/imobdeck.png">
+<meta property="og:image" content="https://cezarnovaes.github.io/Portifolio-Website/images/projetos/imobdeck-1.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0b1016">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -158,7 +158,15 @@
     </div>
 
     <article class="feature reveal">
-      <a class="shot" href="https://imobdeck.com.br" target="_blank" rel="noopener"><img src="images/projetos/imobdeck.png" alt="Site do ImobDeck com o quadro de ordens de serviço" loading="lazy"></a>
+      <div class="carousel carousel-feat" data-carousel>
+        <div class="track" tabindex="0">
+          <figure class="slide"><img src="images/projetos/imobdeck-1.png" alt="Site do ImobDeck"></figure>
+          <figure class="slide"><img src="images/projetos/imobdeck-2.jpg" alt="Quadro de ordens de serviço" loading="lazy"></figure>
+          <figure class="slide"><img src="images/projetos/imobdeck-3.jpg" alt="Detalhe de uma ordem de serviço" loading="lazy"></figure>
+          <figure class="slide"><img src="images/projetos/imobdeck-4.jpg" alt="Pesquisa de comparáveis" loading="lazy"></figure>
+          <figure class="slide"><img src="images/projetos/imobdeck-5.jpg" alt="Agenda e rota das vistorias do dia" loading="lazy"></figure>
+        </div>
+      </div>
       <div class="f-body">
         <p class="badge"><span data-l="pt">Produto próprio · em produção</span><span data-l="en">My product · in production</span></p>
         <h3>ImobDeck</h3>
@@ -174,7 +182,13 @@
     </article>
 
     <article class="feature reverse reveal">
-      <a class="shot" href="https://github.com/cezarnovaes/hora-do-pico" target="_blank" rel="noopener"><img src="images/projetos/hora-do-pico.png" alt="Painel do simulador Hora do Pico com filas por etapa" loading="lazy"></a>
+      <div class="carousel carousel-feat" data-carousel>
+        <div class="track" tabindex="0">
+          <figure class="slide"><img src="images/projetos/hora-do-pico-1.png" alt="Simulação de um turno ao vivo"></figure>
+          <figure class="slide"><img src="images/projetos/hora-do-pico-2.png" alt="Comparação entre dois cenários" loading="lazy"></figure>
+          <figure class="slide"><img src="images/projetos/hora-do-pico-3.png" alt="Interface no celular" loading="lazy"></figure>
+        </div>
+      </div>
       <div class="f-body">
         <p class="badge"><span data-l="pt">Código aberto · 2026</span><span data-l="en">Open source · 2026</span></p>
         <h3>Hora do Pico</h3>
@@ -191,28 +205,52 @@
 
     <div class="grid">
       <article class="card reveal">
-        <div class="card-top c-amber"><span class="mono">ImobDeck Cautelar</span></div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/cautelar-1.png" alt="Site do ImobDeck Cautelar"></figure>
+            <figure class="slide"><img src="images/projetos/cautelar-2.png" alt="Organizador de fotos da vistoria" loading="lazy"></figure>
+            <figure class="slide"><img src="images/projetos/cautelar-3.png" alt="Setas e círculos de marcação nas fotos" loading="lazy"></figure>
+          </div>
+        </div>
         <h3>ImobDeck Cautelar</h3>
         <p><span data-l="pt">Laudo cautelar de vizinhança: imóveis vistoriados por obra, organizador de fotos com setas e marcações, croqui e geração do laudo completo e dos parciais em Word. Usa as mesmas contas e o mesmo servidor do ImobDeck.</span><span data-l="en">Neighborhood precautionary reports: inspected properties per construction site, photo organizer with arrows and markers, site sketch and full and partial reports generated in Word. Shares accounts and server with ImobDeck.</span></p>
         <p class="tags"><span>Node.js</span><span>Electron</span><span>DOCX</span></p>
       </article>
 
       <article class="card reveal">
-        <div class="card-top c-green"><span class="mono">Java 21 · Spring Boot 3</span></div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/sentinela-1.png" alt="Telas do app no celular com dados de demonstração"></figure>
+            <figure class="slide contain"><img src="images/projetos/sentinela-2.png" alt="Relatório mensal de gastos por categoria" loading="lazy"></figure>
+          </div>
+        </div>
         <h3>Sentinela Financeira</h3>
         <p><span data-l="pt">App pessoal local-first que consolida contas e transações via Open Finance (Pluggy) e gera alertas. Back-end em Spring Boot com PostgreSQL, tudo em Docker atrás de um gateway.</span><span data-l="en">A local-first personal app that consolidates accounts and transactions through Open Finance (Pluggy) and raises alerts. Spring Boot back-end with PostgreSQL, all in Docker behind a gateway.</span></p>
         <p class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Docker</span></p>
       </article>
 
       <article class="card reveal">
-        <div class="card-top c-violet"><span class="mono">ROC-AUC 0,775</span></div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/prioriza-1.png" alt="Visão geral do Prioriza"></figure>
+            <figure class="slide"><img src="images/projetos/prioriza-2.png" alt="Simulador de risco de uma reclamação" loading="lazy"></figure>
+            <figure class="slide"><img src="images/projetos/prioriza-3.png" alt="Evidências do modelo" loading="lazy"></figure>
+            <figure class="slide"><img src="images/projetos/prioriza-4.png" alt="Comparação de cenários" loading="lazy"></figure>
+          </div>
+        </div>
         <h3>Prioriza</h3>
         <p><span data-l="pt">Business case do MBA USP/Esalq: estima, já na triagem, o risco de uma reclamação terminar sem solução. 631 mil reclamações, teste temporal e modelo auditável servido por API.</span><span data-l="en">My USP/Esalq MBA business case: estimates at triage the risk that a complaint ends unresolved. 631k complaints, time-based test and an auditable model served through an API.</span></p>
         <p class="tags"><span>Python</span><span>scikit-learn</span><span>FastAPI</span></p>
       </article>
 
       <article class="card reveal">
-        <div class="card-top c-blue"><span class="mono">RAG</span></div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/docchat-1.png" alt="Tela de login do DocChat AI"></figure>
+            <figure class="slide"><img src="images/projetos/docchat-2.png" alt="Envio e lista de documentos" loading="lazy"></figure>
+            <figure class="slide"><img src="images/projetos/docchat-3.png" alt="Chat respondendo sobre um PDF" loading="lazy"></figure>
+          </div>
+        </div>
         <h3>DocChat AI</h3>
         <p><span data-l="pt">Chat com documentos PDF usando IA: o sistema lê os arquivos, busca os trechos relevantes e responde com base neles.</span><span data-l="en">Chat with PDF documents using AI: the system reads the files, retrieves relevant passages and answers from them.</span></p>
         <p class="tags"><span>Java</span><span>Spring Boot</span><span>Docker</span></p>
@@ -220,28 +258,47 @@
       </article>
 
       <article class="card reveal">
-        <div class="card-top c-rose"><span class="mono">Cloudflare Workers · D1</span></div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/seusiteup-1.png" alt="Site do SeuSiteUp"></figure>
+            <figure class="slide"><img src="images/projetos/seusiteup-2.png" alt="Como funciona" loading="lazy"></figure>
+            <figure class="slide"><img src="images/projetos/seusiteup-3.png" alt="Plano e valores" loading="lazy"></figure>
+          </div>
+        </div>
         <h3>SeuSiteUp</h3>
         <p><span data-l="pt">Plataforma multi-tenant de sites white label para pequenos negócios, com painel desktop em Electron para aprovar demos, conversar e ativar o site do cliente.</span><span data-l="en">A multi-tenant white label website platform for small businesses, with an Electron desktop panel to approve demos, talk to leads and activate the client's site.</span></p>
         <p class="tags"><span>Cloudflare</span><span>Node.js</span><span>Electron</span></p>
       </article>
 
       <article class="card has-img reveal">
-        <a class="card-img" href="https://iemi.com.br/ferramenta-de-pricing/" target="_blank" rel="noopener"><img src="images/ProjetoIEMI.png" alt="Plataforma IEMI de análise de preços" loading="lazy"></a>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/../ProjetoIEMI.png" alt="Dashboard da plataforma IEMI"></figure>
+            <figure class="slide"><img src="images/projetos/iemi-2.png" alt="Página pública da ferramenta de pricing" loading="lazy"></figure>
+          </div>
+        </div>
         <h3><span data-l="pt">IEMI, análise de preços</span><span data-l="en">IEMI price analysis</span></h3>
         <p><span data-l="pt">Plataforma web de análise de preços de mercado com dashboards, alimentada por mais de 100 robôs de coleta.</span><span data-l="en">Market price analysis web platform with dashboards, fed by more than 100 scrapers.</span></p>
         <p class="tags"><span>Node.js</span><span>Puppeteer</span><span>Java</span></p>
       </article>
 
       <article class="card has-img reveal">
-        <div class="card-img"><img src="images/imoveis-leilao.png" alt="Aplicativo de imóveis de leilão" loading="lazy"></div>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/../imoveis-leilao.png" alt="Aplicativo de imóveis de leilão"></figure>
+          </div>
+        </div>
         <h3><span data-l="pt">Imóveis de leilão</span><span data-l="en">Auction properties</span></h3>
         <p><span data-l="pt">App para Windows e macOS que coleta imóveis de vários sites de leilão, filtra pelos critérios do usuário e exporta CSV. Projeto freelance com nota 5,0.</span><span data-l="en">Windows and macOS app that collects properties from several auction sites, filters them by user criteria and exports CSV. Freelance project rated 5.0.</span></p>
         <p class="tags"><span>JavaScript</span><span>Web scraping</span><span>CSV</span></p>
       </article>
 
       <article class="card has-img reveal">
-        <a class="card-img" href="https://github.com/cezarnovaes/Projeto_Passagens" target="_blank" rel="noopener"><img src="images/ProjetoPassagens.png" alt="Monitor de passagens aéreas" loading="lazy"></a>
+        <div class="carousel" data-carousel>
+          <div class="track" tabindex="0">
+            <figure class="slide"><img src="images/projetos/../ProjetoPassagens.png" alt="Monitor de passagens aéreas"></figure>
+          </div>
+        </div>
         <h3><span data-l="pt">Monitor de passagens</span><span data-l="en">Flight deal monitor</span></h3>
         <p><span data-l="pt">Coleta preços de passagens, filtra por critérios e avisa por WhatsApp e Telegram, com progresso em tempo real.</span><span data-l="en">Collects airfare prices, filters by criteria and notifies via WhatsApp and Telegram, with real-time progress.</span></p>
         <p class="tags"><span>JavaScript</span><span>Web scraping</span></p>
