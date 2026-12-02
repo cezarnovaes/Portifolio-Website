@@ -1,155 +1,323 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-		<title>Cézar Portifolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="pt-BR" data-lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cézar Novaes | Desenvolvedor Back-end</title>
+<meta name="description" content="Portfólio de Cézar Novaes, desenvolvedor back-end Java, Node.js e PostgreSQL. APIs, regras de negócio, web scraping e automação.">
+<meta property="og:title" content="Cézar Novaes | Desenvolvedor Back-end">
+<meta property="og:description" content="Java, Node.js e PostgreSQL. APIs, regras de negócio, web scraping e automação.">
+<meta property="og:image" content="https://cezarnovaes.github.io/Portifolio-Website/images/projetos/imobdeck.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1016">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  try {
+    var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t);
+    var l = localStorage.getItem('lang'); if (l === 'en') { document.documentElement.setAttribute('data-lang', 'en'); document.documentElement.lang = 'en'; }
+  } catch (e) {}
+</script>
+</head>
+<body>
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
-				<!-- Header -->
-					<header id="header" class="alt" style= "display: flex; justify-content: space-between;">
-						<div class="languages-buttons">
-							<a href="#" id="portuguese-btn">
-								<img src="images/brazil-flag.png" alt="Português" width="32">
-							</a>
-							<a href="#" id="english-btn">
-								<img src="images/usa.png" alt="English" width="32">
-							</a>
-						</div>
-						<h1><a href="index.html">Cézar Novaes Portifolio</a></h1>
-					</header>
+<a class="skip" href="#conteudo"><span data-l="pt">Pular para o conteúdo</span><span data-l="en">Skip to content</span></a>
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<!-- <div class="logo"><span class="icon fa-gem"></span></div> -->
-							<h2>Cézar Novaes Portifolio</h2>
-							<p>Full-Stack Development | Web Scraping | Automation</p>
-						</div>
-					</section>
+<header class="nav" id="topo">
+  <div class="wrap nav-in">
+    <a class="brand" href="#topo" aria-label="Cézar Novaes">
+      <span class="brand-mark">CN</span><span class="brand-name">Cézar Novaes</span>
+    </a>
+    <nav class="links" aria-label="Seções">
+      <a href="#experiencia"><span data-l="pt">Experiência</span><span data-l="en">Experience</span></a>
+      <a href="#projetos"><span data-l="pt">Projetos</span><span data-l="en">Projects</span></a>
+      <a href="#stack">Stack</a>
+      <a href="#contato"><span data-l="pt">Contato</span><span data-l="en">Contact</span></a>
+    </nav>
+    <div class="tools">
+      <button class="chip-btn" id="lang-btn" type="button" aria-label="Mudar idioma / Change language">
+        <span data-l="pt">EN</span><span data-l="en">PT</span>
+      </button>
+      <button class="icon-btn" id="theme-btn" type="button" aria-label="Alternar tema">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-				<!-- Wrapper -->
-					<section id="wrapper">
+<main id="conteudo">
 
-						<!-- One -->
-							<section id="one" class="wrapper spotlight style1">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/FotoPerfil.jpeg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">About Me</h2>
-										<p>Hi, I'm Cézar Novaes, a Full-Stack Developer and Web Scraping Specialist passionate about building efficient and scalable solutions. I'm currently in the 7th semester of my Bachelor's degree in Information Systems, where I focus on software development, data structures, and system architecture.
-											I have a strong interest in automation, data extraction, and backend development, always looking for innovative ways to optimize workflows and enhance performance.</p>
-									</div>
-								</div>
-							</section>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text reveal">
+      <p class="eyebrow"><span class="dot"></span><span data-l="pt">Disponível para novos projetos e oportunidades</span><span data-l="en">Open to new projects and roles</span></p>
+      <h1>Cézar Novaes</h1>
+      <p class="role"><span data-l="pt">Desenvolvedor Back-end</span><span data-l="en">Back-end Developer</span> <span class="mono">Java · Node.js · PostgreSQL</span></p>
+      <p class="lead">
+        <span data-l="pt">Construo APIs, regras de negócio e automações que tiram trabalho manual das pessoas. Passei 3 anos em aplicativos white label, plataformas web e ERP, e hoje mantenho o ImobDeck, um software próprio em produção para avaliação de imóveis.</span>
+        <span data-l="en">I build APIs, business rules and automations that take manual work off people's plates. I spent 3 years on white label apps, web platforms and ERP, and today I run ImobDeck, my own production software for real estate appraisal.</span>
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projetos"><span data-l="pt">Ver projetos</span><span data-l="en">See projects</span></a>
+        <a class="btn" href="assets/Curriculo-Cezar-Novaes.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+          <span data-l="pt">Currículo (PDF)</span><span data-l="en">Résumé (PDF, PT)</span>
+        </a>
+        <a class="icon-link" href="https://github.com/cezarnovaes" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.8 18.3 5.1 18.3 5.1c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/in/cezar-novaes-12a898193/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-frame"><img src="images/FotoPerfil.jpeg" alt="Foto de Cézar Novaes" width="1200" height="1600"></div>
+      <div class="float f1"><strong>5,0</strong><span data-l="pt">nota na Workana</span><span data-l="en">Workana rating</span></div>
+      <div class="float f2"><strong>3+</strong><span data-l="pt">anos em produção</span><span data-l="en">years in production</span></div>
+    </div>
+  </div>
+</section>
 
-						<!-- Two -->
-							<section id="two" class="wrapper alt spotlight style2">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/expertise.png" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Professional Experience</h2>
-										<p>I have extensive experience in full-stack development, working with Java (GWT), Node.js, and JavaScript to create dynamic and responsive applications.
-											Additionally, I specialize in web scraping and automation, where I develop robust crawlers that extract and process data efficiently. I have also worked on API integrations, including WhatsApp and Telegram, to enable real-time notifications and automated systems.
-											My expertise spans from ERP development to custom automation solutions, always with a focus on performance, reliability, and scalability.
-											Let's connect and collaborate on innovative projects!</p>
-									</div>
-								</div>
-							</section>
+<!-- NUMBERS -->
+<section class="wrap" aria-label="Destaques"><div class="stats reveal">
+  <div class="stat"><strong>3+</strong><span data-l="pt">anos de experiência profissional em back-end</span><span data-l="en">years of professional back-end experience</span></div>
+  <div class="stat"><strong>100+</strong><span data-l="pt">robôs de coleta na plataforma IEMI</span><span data-l="en">scrapers in the IEMI platform</span></div>
+  <div class="stat"><strong><span data-l="pt">631 mil</span><span data-l="en">631k</span></strong><span data-l="pt">registros no modelo de risco do MBA</span><span data-l="en">records in my MBA risk model</span></div>
+  <div class="stat"><strong>5,0</strong><span data-l="pt">nota e cliente recorrente na Workana</span><span data-l="en">rating and repeat client on Workana</span></div>
+</div></section>
 
-						<!-- Three -->
-							<section id="three" class="wrapper spotlight style3">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/future.png" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Skills & Technologies</h2>
-										<p>I have hands-on experience with a variety of technologies that allow me to develop efficient and scalable solutions. My tech stack includes:
-											Programming Languages: Java, JavaScript, Node.js, C#
-											Web Development: GWT, HTML, CSS
-											Databases: MySQL, PostgreSQL
-											Automation & Web Scraping: Puppeteer, Selenium, API Integration
-											Development Tools: Git, Pos	tman, Bruno
-											I'm always eager to learn and explore new technologies to stay ahead in the ever-evolving tech landscape.</p>
-									</div>
-								</div>
-							</section>
+<!-- EXPERIENCE -->
+<section class="section" id="experiencia">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">01</p>
+      <h2><span data-l="pt">Experiência</span><span data-l="en">Experience</span></h2>
+    </div>
 
-						<!-- Four -->
-							<section id="four" class="wrapper alt style1">
-								<div class="inner">
-									<h2 class="major">Projects</h2>
-									<p>Here are some of the projects I’ve worked on, showcasing my expertise in full-stack development, web scraping, automation, and software engineering. Each project reflects my commitment to efficiency, scalability, and problem-solving, using modern technologies to deliver impactful solutions.
-										From intelligent data extraction to automated systems and custom web applications, I focus on building practical and high-performance solutions tailored to real-world needs. Feel free to explore my work and reach out if you have any questions!</p>
-									<section class="features">
-										<article>
-											<a href="https://github.com/cezarnovaes/Projeto_Passagens" target="_blank" rel="noopener noreferrer" class="image"><img src="images/ProjetoPassagens.png" alt="" /></a>
-											<h3 class="major">Automated Flight Ticket Scraper & Notification System</h3>
-											<p>I developed a web platform that automates the process of scraping airline ticket data and filtering results based on predefined criteria. The system integrates a web crawler and scraper, extracts flight information, and automatically sends notifications via WhatsApp and Telegram. Additionally, it features a real-time progress tracker for both data extraction and message dispatch.</p>
-											<span id="more-text" style="display: none;">
-												<p>Skills Applied Professionally:
-													Web Scraping & Automation – Extracting and processing flight data efficiently.<br>
-													Full-Stack Development – Building a dynamic web interface for real-time tracking.<br>
-													API Integration – Connecting with WhatsApp and Telegram for automated notifications.<br>
-													Process Optimization – Automating data filtering and message delivery for seamless user experience.</p>
-												<p>This project demonstrates my ability to develop scalable automation solutions, integrate real-time tracking, and optimize data-driven workflows for practical applications.</p>
-											</span>
-											<button id="read-more-btn" onclick="toggleReadMore()" class="special">Read More</button>
-											<p></p>
-											<a href="https://github.com/cezarnovaes/Projeto_Passagens" target="_blank" rel="noopener noreferrer" class="special">GitHub Page</a>
-										</article>
-										<!-- <article>
-											<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
-											<h3 class="major">Netshoes Web Scraper</h3>
-											<p>This project involved the development of a web crawler and scraper in JavaScript, using Puppeteer to extract footwear data (such as product names, prices, descriptions, and ratings) from the Netshoes website. The scraper navigates through the site, collects structured data, and stores it in a JSON file for further analysis. This project demonstrates my skills in web scraping, data extraction, and automation, as well as my ability to handle challenges like dynamic content and website structure changes.</p>
-											<a href="#" class="special">GitHub Page</a>
-										</article> -->
-										<article>
-											<a href="https://github.com/cezarnovaes/Trabalho-Final-1" class="image"><img src="images/pic05.jpg" alt="" /></a>
-											<h3 class="major">Credit Card Registration System</h3>
-											<p>This project was developed as a 4th-semester college assignment. It is a credit card registration and management system built in Java with a MySQL database connection. The system allows users to register, view, edit, and delete credit card information, as well as validate data such as card numbers and expiration dates. It demonstrates my skills in Java programming, database management, and data validation techniques.</p>
-											<a href="https://github.com/cezarnovaes/Trabalho-Final-1" class="special">GitHub Page</a>
-										</article>
-										<article>
-											<a href="https://github.com/cezarnovaes/Sorting" class="image"><img src="images/pic06.jpg" alt="" /></a>
-											<h3 class="major">Sorting Algorithms Implementation in Python</h3>
-											<p>This project involved the implementation of three fundamental sorting algorithms in Python: Selection Sort, Merge Sort, and Quick Sort. Each algorithm was developed from scratch to demonstrate a deep understanding of their logic, time complexity, and efficiency. The project highlights my ability to work with data structures, optimize code, and analyze algorithmic performance. It serves as a practical example of my problem-solving skills and proficiency in Python programming.</p>
-											<a href="https://github.com/cezarnovaes/Sorting" class="special">GitHub Page</a>
-										</article>
-									</section>
-								</div>
-							</section>
+    <ol class="timeline">
+      <li class="reveal">
+        <div class="t-when"><span data-l="pt">2025 até hoje</span><span data-l="en">2025 to present</span></div>
+        <div class="t-body">
+          <h3><span data-l="pt">Criador e desenvolvedor</span><span data-l="en">Founder and developer</span> <span class="at">ImobDeck</span></h3>
+          <p><span data-l="pt">Software próprio para empresas de vistoria e avaliação de imóveis, em produção numa empresa parceira. App desktop em Electron e Node.js com servidor próprio, permissões por empresa, importação de ordens pelo Gmail, roteirização de vistorias com APIs do Google e atualizações assinadas.</span><span data-l="en">My own software for real estate inspection and appraisal companies, in production at a partner company. Electron and Node.js desktop app with its own server, per-company permissions, Gmail order import, Google APIs route planning and signed updates.</span></p>
+          <p class="tags"><span>Node.js</span><span>Electron</span><span>SQLite</span><span>OAuth</span><span>Google APIs</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="t-when"><span data-l="pt">ago. 2025 a nov. 2026</span><span data-l="en">Aug 2025 to Nov 2026</span></div>
+        <div class="t-body">
+          <h3><span data-l="pt">Programador de Software, back-end Java</span><span data-l="en">Software Developer, Java back-end</span> <span class="at">UP Vendas</span></h3>
+          <ul>
+            <li><span data-l="pt">Sistema de pontos para o consumidor final no app white label, da modelagem das tabelas às regras de acúmulo e uso, configurável por marca.</span><span data-l="en">Loyalty points system for end customers in the white label app, from table design to earning and redemption rules, configurable per brand.</span></li>
+            <li><span data-l="pt">Principal responsável por reestruturar o motor de plano de carreira de consultoras e líderes: de solução de um único cliente para um motor configurável com métricas, ciclos, evolução, permanência e regressão.</span><span data-l="en">Led the rebuild of the career plan engine for consultants and leaders: from a single-client solution to a configurable engine with metrics, cycles, promotion, retention and demotion rules.</span></li>
+            <li><span data-l="pt">Novas modalidades de promoção para viabilizar o lançamento do app da Jequiti.</span><span data-l="en">New promotion types that made the Jequiti app launch possible.</span></li>
+          </ul>
+          <p class="tags"><span>Java</span><span>PostgreSQL</span><span>APIs REST</span><span>JWT</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="t-when"><span data-l="pt">mai. 2024 a ago. 2025</span><span data-l="en">May 2024 to Aug 2025</span></div>
+        <div class="t-body">
+          <h3><span data-l="pt">Analista de Suporte de Sistemas, time do ERP</span><span data-l="en">Systems Analyst, ERP team</span> <span class="at">Agely</span></h3>
+          <p><span data-l="pt">Correção de bugs, desempenho e consultas SQL no ERP, relatórios em JasperReports e APIs para integrar o ERP com outros sistemas.</span><span data-l="en">Bug fixes, performance and SQL tuning in the ERP, JasperReports reports and APIs to integrate the ERP with other systems.</span></p>
+          <p class="tags"><span>Java</span><span>GWT</span><span>SQL</span><span>JasperReports</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="t-when"><span data-l="pt">ago. 2023 a mai. 2024</span><span data-l="en">Aug 2023 to May 2024</span></div>
+        <div class="t-body">
+          <h3><span data-l="pt">Estagiário de Desenvolvimento</span><span data-l="en">Developer Intern</span> <span class="at">Agely</span></h3>
+          <p><span data-l="pt">Full stack, em equipe, na plataforma web de análise de preços IEMI e nos robôs de coleta de dados com Node.js e Puppeteer.</span><span data-l="en">Full stack work, in a team, on the IEMI price analysis platform and its Node.js and Puppeteer data collection bots.</span></p>
+          <p class="tags"><span>Node.js</span><span>Puppeteer</span><span>JavaScript</span></p>
+        </div>
+      </li>
+      <li class="reveal">
+        <div class="t-when"><span data-l="pt">em paralelo</span><span data-l="en">alongside</span></div>
+        <div class="t-body">
+          <h3><span data-l="pt">Desenvolvedor freelancer</span><span data-l="en">Freelance developer</span> <span class="at">Workana</span></h3>
+          <p><span data-l="pt">Coleta de dados de leilões e pesquisa imobiliária, automação de rotinas e monitoramento de preços com alertas. Nota 5,0 e cliente recorrente.</span><span data-l="en">Auction and real estate data collection, routine automation and price monitoring with alerts. 5.0 rating and a repeat client.</span></p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
 
-					</section>
+<!-- PROJECTS -->
+<section class="section alt" id="projetos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">02</p>
+      <h2><span data-l="pt">Projetos</span><span data-l="en">Projects</span></h2>
+      <p class="sec-sub"><span data-l="pt">Os mais recentes primeiro. Alguns são privados; nesses mostro o que o sistema faz e como foi construído.</span><span data-l="en">Most recent first. Some are private; for those I describe what the system does and how it was built.</span></p>
+    </div>
 
-				<!-- Footer -->
-					<section id="footer">
-						<div class="inner">
-							<h2 class="major">Get in touch</h2>
-							<p>I'm always open to new opportunities, collaborations, and exciting projects! If you have an idea, a proposal, or just want to chat, feel free to reach out.
-								You can send me an email or connect with me on social media.</p>
-							<ul class="contact">
-								<!-- <li class="icon solid fa-phone">(35) 98437-5164</li> -->
-								<li class="icon solid fa-envelope"><a href="mailto:cezarnovaes14@gmail.com">cezarnovaes14@gmail.com</a></li>
-								<li class="icon brands fa-linkedin"><a href="https://www.linkedin.com/in/cezar-novaes-12a898193/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/cezar-novaes-12a898193/</a></li>
-								<li class="icon brands fa-github"><a href="https://github.com/cezarnovaes" target="_blank" rel="noopener noreferrer">https://github.com/cezarnovaes</a></li>
-							</ul>
-						</div>
-					</section>
+    <article class="feature reveal">
+      <a class="shot" href="https://imobdeck.com.br" target="_blank" rel="noopener"><img src="images/projetos/imobdeck.png" alt="Site do ImobDeck com o quadro de ordens de serviço" loading="lazy"></a>
+      <div class="f-body">
+        <p class="badge"><span data-l="pt">Produto próprio · em produção</span><span data-l="en">My product · in production</span></p>
+        <h3>ImobDeck</h3>
+        <p><span data-l="pt">Sistema para empresas de vistoria e avaliação de imóveis: quadro de ordens de serviço, dossiês com fotos e documentos, pesquisa de comparáveis em portais, ART e laudos. Tudo num app instalado no Windows, ligado a um servidor próprio.</span><span data-l="en">A system for real estate inspection and appraisal companies: service order board, photo and document dossiers, comparables research on listing portals, ART and reports. All in an installed Windows app connected to its own server.</span></p>
+        <ul class="points">
+          <li><span data-l="pt">Importa ordens direto do Gmail (OAuth com PKCE)</span><span data-l="en">Imports orders straight from Gmail (OAuth with PKCE)</span></li>
+          <li><span data-l="pt">Rota das vistorias com trânsito pela Google Route Optimization API</span><span data-l="en">Inspection routes with traffic via Google Route Optimization API</span></li>
+          <li><span data-l="pt">Empresas, usuários e permissões; atualizações automáticas assinadas</span><span data-l="en">Companies, users and permissions; signed automatic updates</span></li>
+        </ul>
+        <p class="tags"><span>Node.js</span><span>Electron</span><span>SQLite</span><span>Google APIs</span></p>
+        <a class="more" href="https://imobdeck.com.br" target="_blank" rel="noopener">imobdeck.com.br <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </article>
 
-			</div>
+    <article class="feature reverse reveal">
+      <a class="shot" href="https://github.com/cezarnovaes/hora-do-pico" target="_blank" rel="noopener"><img src="images/projetos/hora-do-pico.png" alt="Painel do simulador Hora do Pico com filas por etapa" loading="lazy"></a>
+      <div class="f-body">
+        <p class="badge"><span data-l="pt">Código aberto · 2026</span><span data-l="en">Open source · 2026</span></p>
+        <h3>Hora do Pico</h3>
+        <p><span data-l="pt">Simulador de filas por eventos discretos. Você monta um turno (cafeteria, food truck, cantina), muda pessoas e tempos em cada etapa e compara o efeito usando exatamente a mesma sequência de pedidos.</span><span data-l="en">A discrete event queue simulator. Build a shift (coffee shop, food truck, canteen), change staff and times at each step and compare the effect on the exact same sequence of orders.</span></p>
+        <ul class="points">
+          <li><span data-l="pt">Linha do tempo com play, pausa e comparação de cenários</span><span data-l="en">Timeline with play, pause and scenario comparison</span></li>
+          <li><span data-l="pt">Exporta CSV com cada passagem de pedido por etapa</span><span data-l="en">CSV export with every order step</span></li>
+          <li><span data-l="pt">Testes de ponta a ponta e acessibilidade no CI</span><span data-l="en">End-to-end and accessibility tests in CI</span></li>
+        </ul>
+        <p class="tags"><span>JavaScript</span><span>Vite</span><span>Playwright</span><span>axe-core</span></p>
+        <a class="more" href="https://github.com/cezarnovaes/hora-do-pico" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </article>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+    <div class="grid">
+      <article class="card reveal">
+        <div class="card-top c-amber"><span class="mono">ImobDeck Cautelar</span></div>
+        <h3>ImobDeck Cautelar</h3>
+        <p><span data-l="pt">Laudo cautelar de vizinhança: imóveis vistoriados por obra, organizador de fotos com setas e marcações, croqui e geração do laudo completo e dos parciais em Word. Usa as mesmas contas e o mesmo servidor do ImobDeck.</span><span data-l="en">Neighborhood precautionary reports: inspected properties per construction site, photo organizer with arrows and markers, site sketch and full and partial reports generated in Word. Shares accounts and server with ImobDeck.</span></p>
+        <p class="tags"><span>Node.js</span><span>Electron</span><span>DOCX</span></p>
+      </article>
 
-	</body>
+      <article class="card reveal">
+        <div class="card-top c-green"><span class="mono">Java 21 · Spring Boot 3</span></div>
+        <h3>Sentinela Financeira</h3>
+        <p><span data-l="pt">App pessoal local-first que consolida contas e transações via Open Finance (Pluggy) e gera alertas. Back-end em Spring Boot com PostgreSQL, tudo em Docker atrás de um gateway.</span><span data-l="en">A local-first personal app that consolidates accounts and transactions through Open Finance (Pluggy) and raises alerts. Spring Boot back-end with PostgreSQL, all in Docker behind a gateway.</span></p>
+        <p class="tags"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>Docker</span></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top c-violet"><span class="mono">ROC-AUC 0,775</span></div>
+        <h3>Prioriza</h3>
+        <p><span data-l="pt">Business case do MBA USP/Esalq: estima, já na triagem, o risco de uma reclamação terminar sem solução. 631 mil reclamações, teste temporal e modelo auditável servido por API.</span><span data-l="en">My USP/Esalq MBA business case: estimates at triage the risk that a complaint ends unresolved. 631k complaints, time-based test and an auditable model served through an API.</span></p>
+        <p class="tags"><span>Python</span><span>scikit-learn</span><span>FastAPI</span></p>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top c-blue"><span class="mono">RAG</span></div>
+        <h3>DocChat AI</h3>
+        <p><span data-l="pt">Chat com documentos PDF usando IA: o sistema lê os arquivos, busca os trechos relevantes e responde com base neles.</span><span data-l="en">Chat with PDF documents using AI: the system reads the files, retrieves relevant passages and answers from them.</span></p>
+        <p class="tags"><span>Java</span><span>Spring Boot</span><span>Docker</span></p>
+        <a class="more" href="https://github.com/cezarnovaes/docchat-ai" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-top c-rose"><span class="mono">Cloudflare Workers · D1</span></div>
+        <h3>SeuSiteUp</h3>
+        <p><span data-l="pt">Plataforma multi-tenant de sites white label para pequenos negócios, com painel desktop em Electron para aprovar demos, conversar e ativar o site do cliente.</span><span data-l="en">A multi-tenant white label website platform for small businesses, with an Electron desktop panel to approve demos, talk to leads and activate the client's site.</span></p>
+        <p class="tags"><span>Cloudflare</span><span>Node.js</span><span>Electron</span></p>
+      </article>
+
+      <article class="card has-img reveal">
+        <a class="card-img" href="https://iemi.com.br/ferramenta-de-pricing/" target="_blank" rel="noopener"><img src="images/ProjetoIEMI.png" alt="Plataforma IEMI de análise de preços" loading="lazy"></a>
+        <h3><span data-l="pt">IEMI, análise de preços</span><span data-l="en">IEMI price analysis</span></h3>
+        <p><span data-l="pt">Plataforma web de análise de preços de mercado com dashboards, alimentada por mais de 100 robôs de coleta.</span><span data-l="en">Market price analysis web platform with dashboards, fed by more than 100 scrapers.</span></p>
+        <p class="tags"><span>Node.js</span><span>Puppeteer</span><span>Java</span></p>
+      </article>
+
+      <article class="card has-img reveal">
+        <div class="card-img"><img src="images/imoveis-leilao.png" alt="Aplicativo de imóveis de leilão" loading="lazy"></div>
+        <h3><span data-l="pt">Imóveis de leilão</span><span data-l="en">Auction properties</span></h3>
+        <p><span data-l="pt">App para Windows e macOS que coleta imóveis de vários sites de leilão, filtra pelos critérios do usuário e exporta CSV. Projeto freelance com nota 5,0.</span><span data-l="en">Windows and macOS app that collects properties from several auction sites, filters them by user criteria and exports CSV. Freelance project rated 5.0.</span></p>
+        <p class="tags"><span>JavaScript</span><span>Web scraping</span><span>CSV</span></p>
+      </article>
+
+      <article class="card has-img reveal">
+        <a class="card-img" href="https://github.com/cezarnovaes/Projeto_Passagens" target="_blank" rel="noopener"><img src="images/ProjetoPassagens.png" alt="Monitor de passagens aéreas" loading="lazy"></a>
+        <h3><span data-l="pt">Monitor de passagens</span><span data-l="en">Flight deal monitor</span></h3>
+        <p><span data-l="pt">Coleta preços de passagens, filtra por critérios e avisa por WhatsApp e Telegram, com progresso em tempo real.</span><span data-l="en">Collects airfare prices, filters by criteria and notifies via WhatsApp and Telegram, with real-time progress.</span></p>
+        <p class="tags"><span>JavaScript</span><span>Web scraping</span></p>
+        <a class="more" href="https://github.com/cezarnovaes/Projeto_Passagens" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="section" id="stack">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="kicker">03</p>
+      <h2>Stack</h2>
+    </div>
+    <div class="stack">
+      <div class="stack-col reveal">
+        <h3>Back-end</h3>
+        <p class="tags big"><span>Java</span><span>Spring Boot 3</span><span>Spring Security</span><span>JWT</span><span>Node.js</span><span>APIs REST</span><span>Python</span><span>FastAPI</span></p>
+      </div>
+      <div class="stack-col reveal">
+        <h3><span data-l="pt">Dados</span><span data-l="en">Data</span></h3>
+        <p class="tags big"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>SQL tuning</span><span data-l="pt">Modelagem</span><span data-l="en">Data modeling</span><span>JasperReports</span></p>
+      </div>
+      <div class="stack-col reveal">
+        <h3><span data-l="pt">Automação</span><span data-l="en">Automation</span></h3>
+        <p class="tags big"><span>Web scraping</span><span>Puppeteer</span><span>Playwright</span><span>Google APIs</span><span>Gmail</span><span>OAuth</span></p>
+      </div>
+      <div class="stack-col reveal">
+        <h3><span data-l="pt">Outros</span><span data-l="en">Other</span></h3>
+        <p class="tags big"><span>Electron</span><span>Docker</span><span>Git</span><span>GWT</span><span>Cloudflare Workers</span><span data-l="pt">IA aplicada (RAG)</span><span data-l="en">Applied AI (RAG)</span></p>
+      </div>
+    </div>
+
+    <div class="edu reveal">
+      <div>
+        <h3><span data-l="pt">Formação</span><span data-l="en">Education</span></h3>
+        <p><strong><span data-l="pt">MBA em Data Science, Inteligência Artificial e Analytics</span><span data-l="en">MBA in Data Science, Artificial Intelligence and Analytics</span></strong><br><span class="muted">USP/Esalq · <span data-l="pt">em andamento</span><span data-l="en">in progress</span></span></p>
+        <p><strong><span data-l="pt">Bacharelado em Sistemas de Informação</span><span data-l="en">B.Sc. in Information Systems</span></strong><br><span class="muted">Libertas Faculdades Integradas · 2022 a 2025</span></p>
+      </div>
+      <div>
+        <h3><span data-l="pt">Idiomas</span><span data-l="en">Languages</span></h3>
+        <p><span data-l="pt">Português nativo</span><span data-l="en">Portuguese, native</span><br>
+           <span data-l="pt">Inglês avançado</span><span data-l="en">English, advanced</span><br>
+           <span data-l="pt">Espanhol intermediário</span><span data-l="en">Spanish, intermediate</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contato">
+  <div class="wrap contact-in reveal">
+    <h2><span data-l="pt">Vamos conversar?</span><span data-l="en">Let's talk</span></h2>
+    <p><span data-l="pt">Tem uma vaga, um sistema para evoluir ou uma rotina manual que precisa virar automação? Me chama.</span><span data-l="en">Have a role, a system to evolve or a manual routine that should be automated? Get in touch.</span></p>
+    <div class="cta center">
+      <a class="btn primary" href="mailto:cezarnovaes14@gmail.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        cezarnovaes14@gmail.com
+      </a>
+      <a class="btn" href="https://www.linkedin.com/in/cezar-novaes-12a898193/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/cezarnovaes" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© 2026 Cézar Novaes</span>
+    <span class="muted">São Sebastião do Paraíso, MG</span>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
 </html>
