@@ -55,9 +55,9 @@
     if (slides.length < 2) return;
 
     var prev = document.createElement('button');
-    prev.type = 'button'; prev.className = 'c-btn c-prev'; prev.innerHTML = ARROW_L; prev.setAttribute('aria-label', 'Imagem anterior');
+    prev.type = 'button'; prev.className = 'c-btn c-prev'; prev.innerHTML = ARROW_L; prev.setAttribute('aria-label', 'Previous image');
     var next = document.createElement('button');
-    next.type = 'button'; next.className = 'c-btn c-next'; next.innerHTML = ARROW_R; next.setAttribute('aria-label', 'Próxima imagem');
+    next.type = 'button'; next.className = 'c-btn c-next'; next.innerHTML = ARROW_R; next.setAttribute('aria-label', 'Next image');
     var dots = document.createElement('div');
     dots.className = 'dots';
     slides.forEach(function (_, i) {
@@ -95,9 +95,9 @@
   lb.setAttribute('role', 'dialog');
   lb.setAttribute('aria-modal', 'true');
   lb.innerHTML = '<img alt=""><p class="lb-cap"></p>' +
-    '<button type="button" class="lb-btn lb-close" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
-    '<button type="button" class="lb-btn lb-prev" aria-label="Anterior">' + ARROW_L + '</button>' +
-    '<button type="button" class="lb-btn lb-next" aria-label="Próxima">' + ARROW_R + '</button>';
+    '<button type="button" class="lb-btn lb-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>' +
+    '<button type="button" class="lb-btn lb-prev" aria-label="Previous">' + ARROW_L + '</button>' +
+    '<button type="button" class="lb-btn lb-next" aria-label="Next">' + ARROW_R + '</button>';
   document.body.appendChild(lb);
   var lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.lb-cap');
   var lbSet = [], lbIdx = 0, lastFocus = null;
